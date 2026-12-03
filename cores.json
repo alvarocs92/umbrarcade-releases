@@ -1,7 +1,26 @@
 {
     "version":  1,
-    "note":  "Overrides de cores de UmbrArcade. Solo se listan los cores que reemplazan al que viene en el APK. Se administra con tools/release-cores.ps1.",
     "cores":  {
-
+                  "mgba":  {
+                               "version":  "0.10.5-test1",
+                               "files":  {
+                                             "x86_64":  {
+                                                            "url":  "https://github.com/alvarocs92/umbrarcade-releases/releases/download/cores-mgba-0.10.5-test1/x86_64-libfbneo_libretro_android.so",
+                                                            "sha256":  "144876bf1c0897ed506efd431a745ccb0e6cd6d87c9d778a67cb4c0a2f5736ef"
+                                                        },
+                                             "x86":  {
+                                                         "url":  "https://github.com/alvarocs92/umbrarcade-releases/releases/download/cores-mgba-0.10.5-test1/x86-libfbneo_libretro_android.so",
+                                                         "sha256":  "d502c5b36f6c2b89ed2d1944cddc93b81bc7adffdfbf4fcf98e91af41c6f849c"
+                                                     },
+                                             "arm64-v8a":  {
+                                                               "url":  "https://github.com/alvarocs92/umbrarcade-releases/releases/download/cores-mgba-0.10.5-test1/arm64-v8a-libfbneo_libretro_android.so",
+                                                               "sha256":  "88fd9f4aa9d8f235b58e64e78947ede0965c1e7ff85caf03dbcfcfe914b2e583"
+                                                           },
+                                             "armeabi-v7a":  {
+                                                                 "url":  "https://github.com/alvarocs92/umbrarcade-releases/releases/download/cores-mgba-0.10.5-test1/armeabi-v7a-libfbneo_libretro_android.so",
+                                                                 "sha256":  "52d96ed7a86e865dfabeb77392793867ac688e289d55f605c07b9ee1844010aa"
+                                                             }
+                                         }
+                           }
               }
 }
