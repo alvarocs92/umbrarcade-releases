@@ -1,0 +1,7 @@
+{
+    "version":  1,
+    "note":  "Overrides de cores de UmbrArcade. Solo se listan los cores que reemplazan al que viene en el APK. Se administra con tools/release-cores.ps1.",
+    "cores":  {
+
+              }
+}
