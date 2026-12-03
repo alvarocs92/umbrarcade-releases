@@ -1,12 +1,18 @@
 ﻿{
-    "versionCode":  1706,
-    "versionName":  "1.0.0",
-    "apkUrl":  "https://github.com/alvarocs92/umbrarcade-releases/releases/download/v1.0.0/umbrarcade-1.0.0-{abi}.apk",
+    "versionCode":  1806,
+    "versionName":  "1.1",
+    "apkUrl":  "https://github.com/alvarocs92/umbrarcade-releases/releases/download/v1.1/umbrarcade-1.1-{abi}.apk",
     "sha256":  {
-                   "arm64-v8a":  "bb7a3c526cf67c4acb81ef93fc3436835824c57005d65f4ef7aa9badbd94c337",
-                   "armeabi-v7a":  "d2c8527671ce3f999f01c70b362739a5f01d6678803c6371d4704c8b02d35fa2",
-                   "x86":  "48da7b177823264ab1e618f4d026037acc8c8b0f5f2f3baecd81cddbb96ca0a7",
-                   "x86_64":  "acfd648f1176f5b04dec854eb309b0c937d2c820e872876b3b7315e6fbd069d3"
+                   "arm64-v8a":  "47dc24f5755571c8e662562c7b8b792c2d7bca4f818176fecbf20f20f8a63b6d",
+                   "armeabi-v7a":  "3bc475eddec0031d8c2d262b9cbefea7366bcefd77f02c22b4472b1a97a65dbc",
+                   "x86":  "459e22176337de34bc3ba59d31b200a04ee6d42addad37bdeaa9d0925355ac7e",
+                   "x86_64":  "2954463a266df355ac803fb8672ed9ecc59bc1bb0ca90a2cb771ded478325857"
                },
-    "notes":  "Primera version para instalacion directa. Corrige el error al abrir juegos de Game Boy Advance. Sistemas: NES, SNES, Arcade, Neo Geo, Game Boy/Color y Game Boy Advance."
+    "size":  {
+                 "arm64-v8a":  38911103,
+                 "armeabi-v7a":  35465355,
+                 "x86":  37128879,
+                 "x86_64":  39846907
+             },
+    "notes":  "Actualizador arreglado: la descarga se verifica y se instala sin salir de la app.\nEl aviso muestra version, peso y novedades, y permite cancelar la descarga.\nInstalacion en TV: umbrarcade.online/tv"
 }
