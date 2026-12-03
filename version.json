@@ -1,18 +1,18 @@
 ﻿{
-    "versionCode":  1906,
-    "versionName":  "1.2",
-    "apkUrl":  "https://github.com/alvarocs92/umbrarcade-releases/releases/download/v1.2/umbrarcade-1.2-{abi}.apk",
+    "versionCode":  2006,
+    "versionName":  "1.3",
+    "apkUrl":  "https://github.com/alvarocs92/umbrarcade-releases/releases/download/v1.3/umbrarcade-1.3-{abi}.apk",
     "sha256":  {
-                   "arm64-v8a":  "cb59c38ae69af5a8d0dabcf2da17f749064948d9898de2ee5dc64237006557fe",
-                   "armeabi-v7a":  "6c45e3d4a1afbc66860439e25066c81cbbfe59846ebeb8f87dd959e5895762ef",
-                   "x86":  "a7ea01e972a4b8430686fbf9ffa27d3a5fb15be532a14320ff076101eddb3899",
-                   "x86_64":  "9a09dde0ee01ce176bb4f8a5d8eed6ddc60de648d3bbac457cb43b898f52f8cd"
+                   "arm64-v8a":  "3b3b7c4bc20339264b6733ff57866492514e42a73e9ca95baa92e305e09b09bb",
+                   "armeabi-v7a":  "817939588d09233a16d97150af33ca53593903c411c0270a6dce5403631324cb",
+                   "x86":  "36fbbb684e168b7166333ca3537ff69543d55890483a3363824191bebe542e54",
+                   "x86_64":  "b7fffc1405dd0935914320cc5958bc595130c3243dc24f1a5452684c29da4159"
                },
     "size":  {
-                 "arm64-v8a":  38911155,
-                 "armeabi-v7a":  35465407,
-                 "x86":  37128931,
-                 "x86_64":  39846959
+                 "arm64-v8a":  38913911,
+                 "armeabi-v7a":  35468159,
+                 "x86":  37131687,
+                 "x86_64":  39849715
              },
-    "notes":  "Prueba del actualizador automatico: esta version existe para verificar que la 1.1 se actualiza sola desde el aviso.\nInstalacion en TV: umbrarcade.online/tv"
+    "notes":  "Actualizador arreglado de verdad: la descarga del APK usa el TLS del sistema y ya no falla contra el CDN de GitHub.\nCualquier error de actualizacion ahora se muestra en pantalla con un boton para reintentar.\nInstalacion en TV: umbrarcade.online/tv"
 }
